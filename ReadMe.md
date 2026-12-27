@@ -1,5 +1,5 @@
 # About Me:
-🔭 I’m currently working on something thats never done before<br>🌱 I’m currently learning something that can change the future<br>💬 Ask me about Ideas , I'll give 100.<br>⚡ Fun fact is that I'm uncommon.
+🔭 Curious by default. Builder by instinct <br> Currently: Experimenting, exploring, and figuring out what's possible.<br>🌱 I’m currently learning something that can change the future<br>💬 Ask me about Ideas , I'll give you 100.<br>⚡ Fun fact: My best ideas arrive when I'm supposed to be sleeping.
 
 
 ## 🌐 Socials:

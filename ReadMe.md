@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 🔭 I’m currently working on something thats never done before<br>🌱 I’m currently learning something that can change the future<br>💬 Ask me about Ideas , I'll give 100.<br>⚡ Fun fact is that I'm uncommon.
 
 
